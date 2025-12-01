@@ -1,0 +1,3 @@
+Gene,Δ_transcripts_GenBank_minus_RefSeq,Δ_exons_GenBank_minus_RefSeq,Δ_CDS_length_GenBank_minus_RefSeq
+BRCA1,367,-23,1546473
+TP53,17,-16,16392
